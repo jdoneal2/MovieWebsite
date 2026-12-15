@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context path="/MovieWebsite">
+
+    <Resource
+        name="jdbc/movie_db"
+        auth="Container"
+        type="javax.sql.DataSource"
+        driverClassName="com.mysql.cj.jdbc.Driver"
+        url="jdbc:mysql://localhost:3306/movie_db"
+        username="root"
+        password="YOUR_MYSQL_PASSWORD"
+        maxTotal="10"
+        maxIdle="5"
+        maxWaitMillis="10000"
+    />
+
+</Context>
